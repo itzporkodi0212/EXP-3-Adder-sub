@@ -15,12 +15,14 @@ Half Subtractor:
 ### Files to be Created
 File name	Purpose
 half_add_sub.v	Arithmetic-circuit RTL
-half_add_sub_tb.v	Stimulus and VCD generation
+half_add_sub_tb.v	Stimulus and VCD generationc
 
 ### Verilog Program
-```
+```<img width="1920" height="1080" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/fd40c993-9c30-4fb6-9e88-df82fa7dc41c" />
+
 ```
 ### Testbench Program
+<img width="1920" height="1080" alt="Screenshot (25)" src="https://github.com/user-attachments/assets/bde91c68-bf28-4faf-a51e-8c73e750c173" />
 
 
 ### Truth Table
@@ -85,6 +87,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ### Output
 
+<img width="1920" height="1080" alt="Screenshot (26)" src="https://github.com/user-attachments/assets/8675b6b3-2a58-4b9c-8bd6-6129a0a324ab" />
 
 ### Viva-Voce Questions
 
